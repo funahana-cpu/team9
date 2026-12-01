@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bvegtpn81rkxe"]
+
+[ext_resource type="Script" uid="uid://k8pc3nj1g8nd" path="res://puzzle.gd" id="1_03ub4"]
+
+[node name="Puzzle" type="Node2D" unique_id=1340129427]
+script = ExtResource("1_03ub4")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=121602196]
+
+[node name="Board" type="Node2D" parent="." unique_id=13616862]
+
+[node name="PieceSlots" type="Node2D" parent="." unique_id=685863831]
+
+[node name="GameTimer" type="Timer" parent="." unique_id=225829590]
