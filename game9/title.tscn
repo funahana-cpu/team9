@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c4e2u1pet2347"]
+
+[ext_resource type="Texture2D" uid="uid://b8iqct5qqpied" path="res://img/title_back.png" id="2_kpexm"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+
+[node name="Title" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=1597890546]
+position = Vector2(-150, 0)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("2_kpexm")
+
+[node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
+offset_left = 404.0
+offset_top = 166.0
+offset_right = 786.0
+offset_bottom = 254.0
+text = "Chain Assult"
+horizontal_alignment = 1

@@ -5,10 +5,43 @@
 [node name="Puzzle" type="Node2D" unique_id=1340129427]
 script = ExtResource("1_03ub4")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=121602196]
-
 [node name="Board" type="Node2D" parent="." unique_id=13616862]
 
 [node name="PieceSlots" type="Node2D" parent="." unique_id=685863831]
 
+[node name="UI" type="CanvasLayer" parent="." unique_id=121602196]
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=48203396]
+offset_left = 41.0
+offset_top = 19.0
+offset_right = 234.0
+offset_bottom = 95.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 50
+text = "Score"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimerLabel" type="Label" parent="UI" unique_id=751886035]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -22.5
+offset_right = 22.5
+offset_bottom = 23.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 50)
+theme_override_font_sizes/font_size = 50
+text = "Timer"
+
+[node name="ResetButton" type="Button" parent="UI" unique_id=1953370988]
+visible = false
+offset_right = 8.0
+offset_bottom = 8.0
+
 [node name="GameTimer" type="Timer" parent="." unique_id=225829590]
+wait_time = 30.0
+one_shot = true
