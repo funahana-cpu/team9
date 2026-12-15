@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c4e2u1pet2347"]
 
+[ext_resource type="Script" uid="uid://clncmmoi7n0db" path="res://title.gd" id="1_oyqm6"]
 [ext_resource type="Texture2D" uid="uid://b8iqct5qqpied" path="res://img/title_back.png" id="1_y7k74"]
 
 [node name="Title" type="Control" unique_id=1114737489]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_oyqm6")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=931350752]
 layout_mode = 1
